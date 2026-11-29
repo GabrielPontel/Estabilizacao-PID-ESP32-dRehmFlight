@@ -4,6 +4,10 @@ Este é o repositório da minha Iniciação Científica no IFSP, câmpus Preside
 
 A bancada é uma viga apoiada no centro, com um motor brushless em cada ponta. Um ESP32 lê a inclinação por um sensor inercial e corrige o empuxo dos dois motores com um PID em cascata. O firmware é uma adaptação do [dRehmFlight](https://github.com/nickrehm/dRehmFlight), um controlador de voo open-source.
 
+![Viga estabilizando com o BMI323 por SPI](midia/estabilizacao.gif)
+
+*BMI323 por SPI, acelerador em 1150 µs e o PID final. [Vídeo em melhor qualidade](midia/estabilizacao.mp4).*
+
 Depois da sintonia por Ziegler-Nichols e de uma rodada de refinamento em teste, fiquei com **Kp 0,31, Ki 0,4 e Kd 0,14**.
 
 ## Por onde começar
