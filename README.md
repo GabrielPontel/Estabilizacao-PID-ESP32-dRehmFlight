@@ -1,5 +1,7 @@
 # Estabilização de uma viga com dois motores brushless (ESP32 + PID)
 
+**Status:** projeto concluído em dezembro de 2026 e apresentado no 17º CONICT do IFSP.
+
 Este é o repositório da minha Iniciação Científica no IFSP, câmpus Presidente Epitácio. O título da proposta é *Desenvolvimento de uma Aplicação Web do Controlador PID para Estabilização de um Motor Brushless via ESP32*. O repositório se chamava Projeto-IC e foi renomeado.
 
 A bancada é uma viga apoiada no centro, com um motor brushless em cada ponta. Um ESP32 lê a inclinação por um sensor inercial e corrige o empuxo dos dois motores com um PID em cascata. O firmware é uma adaptação do [dRehmFlight](https://github.com/nickrehm/dRehmFlight), um controlador de voo open-source.
@@ -38,3 +40,8 @@ O que mais pesou foi o barramento, não o sensor. Por I2C, os dois sensores deix
 ![Jitter do tempo do laço](comparativos/resultados/graficos/3_jitter_tempo_colunas.png)
 
 Foi uma corrida por configuração, então os números servem para comparar entre si e não como medida definitiva. Definições e os demais gráficos estão no [README de `comparativos/`](comparativos/README.md).
+
+
+## Licença
+
+Distribuído sob a licença MIT, a mesma do [dRehmFlight](https://github.com/nickrehm/dRehmFlight). Veja o arquivo [`LICENSE`](LICENSE).
